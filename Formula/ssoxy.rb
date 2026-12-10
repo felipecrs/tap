@@ -3,28 +3,28 @@
 class Ssoxy < Formula
   desc "Give CLIs, MCP servers and scrapers your browser session, never the cookie"
   homepage "https://ssoxy.felipecrs.com"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.10.0/ssoxy-aarch64-apple-darwin.tar.gz"
-      sha256 "b7a58ba975a786ad47cdbc775eac7290d4f5a9feea392869b223f9201532b7fc"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.0/ssoxy-aarch64-apple-darwin.tar.gz"
+      sha256 "958b4560b9bc0b7eac23a7547901ecb782d6ef12380e582ac8c7d96af7ebef1d"
     end
     on_intel do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.10.0/ssoxy-x86_64-apple-darwin.tar.gz"
-      sha256 "82cc99fd0919a73b35ce8fd12267fa476b89ca90d9e20772fbf95f88cd0f9093"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.0/ssoxy-x86_64-apple-darwin.tar.gz"
+      sha256 "bd6696d5fbbaa6a0d64cdecba892d14b1fba79e13bdcc57a901d134575f01877"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.10.0/ssoxy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0414c4d51745bb24830f831df506918a297f27f451a78a74ade85ba03f1ad878"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.0/ssoxy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fdde65a68eac89a37ca55a0ee5cea99127b72106f8fc21c11e34f7efa3f012b8"
     end
     on_intel do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.10.0/ssoxy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3860dcc42ef2192a3d1cd846b2e0bb4de90cbd36fa512567dc4825ea6a25f3bc"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.0/ssoxy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fca02c8da075c1ed24c9aed8e847e21352084801dba1a98d6e787bfabd58eb76"
     end
   end
 
@@ -35,7 +35,7 @@ class Ssoxy < Formula
   def caveats
     <<~EOS
       To let ssoxy read your browser session, add the extension to your browser once:
-        ssoxy install --browser chrome
+        ssoxy setup --browser chrome
     EOS
   end
 
