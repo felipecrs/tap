@@ -3,33 +3,35 @@
 class Ssoxy < Formula
   desc "Give CLIs, MCP servers and scrapers your browser session, never the cookie"
   homepage "https://ssoxy.felipecrs.com"
-  version "0.11.2"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.2/ssoxy-aarch64-apple-darwin.tar.gz"
-      sha256 "5aefc88e74d334ab593f61f7d6ec8d7f675ea406417266e6e76659990256be17"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-aarch64-apple-darwin.tar.gz"
+      sha256 "8defa9d758d0b6909fb33a3daecceb635012be707b883610505c5ee4036b9b05"
     end
     on_intel do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.2/ssoxy-x86_64-apple-darwin.tar.gz"
-      sha256 "d028d69d0bea19b0d31c6faee3f1f9dba356104f84adc4a5d04b007383af5aa1"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-x86_64-apple-darwin.tar.gz"
+      sha256 "81233944d3f35383f8390dd8a23e4f360b65645d9c69346dc8a43fc2f55bbe56"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.2/ssoxy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a48953a7593734c41e7d64e42e92bbb85ca1d7349c090271577b5633e0c2b0e6"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a5a1d34e589db78e64cf518b01b55f4473d1ac59a007aa4484fee9b038e0ae63"
     end
     on_intel do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.11.2/ssoxy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cc898506e7e21a74867fcf8a321c342ca6667945c413472909f02204fbea63c1"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f14be794835b3140ecebe3a1f7d6caf8673f508587e8ddacc2d13c542905a7f0"
     end
   end
 
   def install
     bin.install "ssoxy"
+    # The overlay's font is under the SIL Open Font License, whose notice ships in the archive.
+    prefix.install "Inter-LICENSE.txt"
   end
 
   def caveats
