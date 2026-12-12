@@ -3,28 +3,28 @@
 class Ssoxy < Formula
   desc "Give CLIs, MCP servers and scrapers your browser session, never the cookie"
   homepage "https://ssoxy.felipecrs.com"
-  version "0.12.0"
+  version "0.12.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-aarch64-apple-darwin.tar.gz"
-      sha256 "8defa9d758d0b6909fb33a3daecceb635012be707b883610505c5ee4036b9b05"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.1/ssoxy-aarch64-apple-darwin.tar.gz"
+      sha256 "0b457043a07b06b51f9b870e353c7c9274c07f3a45f4e5c0db433192743d00c2"
     end
     on_intel do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-x86_64-apple-darwin.tar.gz"
-      sha256 "81233944d3f35383f8390dd8a23e4f360b65645d9c69346dc8a43fc2f55bbe56"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.1/ssoxy-x86_64-apple-darwin.tar.gz"
+      sha256 "a50f0bd19dae9e57dbd3109fb2dbc7ca0e57f1055796b7d34268855b07b06788"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a5a1d34e589db78e64cf518b01b55f4473d1ac59a007aa4484fee9b038e0ae63"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.1/ssoxy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7a8779f251c4a98badd243208b5c2554cb1c34ffe3c6484c676cb905c084dad0"
     end
     on_intel do
-      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.0/ssoxy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f14be794835b3140ecebe3a1f7d6caf8673f508587e8ddacc2d13c542905a7f0"
+      url "https://github.com/felipecrs/ssoxy/releases/download/v0.12.1/ssoxy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "28fc59dfc46fa5dfddf6b7a1fe6eb69da885f2a13f6490184ad8d8c914a362f5"
     end
   end
 
