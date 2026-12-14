@@ -3,28 +3,28 @@
 class Mmate < Formula
   desc "One local router that lets Claude Code, Codex, GitHub Copilot CLI and VS Code use any model"
   homepage "https://mmate.felipecrs.com"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/felipecrs/mmate/releases/download/v0.9.0/mmate-aarch64-apple-darwin.tar.gz"
-      sha256 "c2b110e8676d3b0aa1db3196686ecadbcc225ef0fd69f6f66ef69ac43dfb403b"
+      url "https://github.com/felipecrs/mmate/releases/download/v0.9.1/mmate-aarch64-apple-darwin.tar.gz"
+      sha256 "88ed86d924ab39cb1293d234814d13c07accd3b86a0c775e8cb758c20d1709cb"
     end
     on_intel do
-      url "https://github.com/felipecrs/mmate/releases/download/v0.9.0/mmate-x86_64-apple-darwin.tar.gz"
-      sha256 "782c90060b18700621e7ed315cbfc022c080f89a0f729f6f19aae96c31130ca6"
+      url "https://github.com/felipecrs/mmate/releases/download/v0.9.1/mmate-x86_64-apple-darwin.tar.gz"
+      sha256 "ce1e1212095f49717e97a88012cd794b13c66f85ea963bffbd9e113e5c89c2e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/felipecrs/mmate/releases/download/v0.9.0/mmate-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0354dd89b0250d4ea9659d1d2d6744e00a7147a7101e5d5eb1164cdfa02326cb"
+      url "https://github.com/felipecrs/mmate/releases/download/v0.9.1/mmate-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ef8338b44faac2bf77e67d87afc63cfaa4067f0b1352abe024d44ae47bd7a85d"
     end
     on_intel do
-      url "https://github.com/felipecrs/mmate/releases/download/v0.9.0/mmate-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "601f772bcc2c1557dea1d30df66c2ae6baffe83820b74dfeb45c3807e75c7ba3"
+      url "https://github.com/felipecrs/mmate/releases/download/v0.9.1/mmate-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "84a6e68865aa9facc38550756d2135b5f2fdcde8a8f0ca7ae52c8a9f1cc186d5"
     end
   end
 
